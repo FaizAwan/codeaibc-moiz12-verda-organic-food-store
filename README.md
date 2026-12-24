@@ -1,2 +1,5 @@
-# codeaibc-moiz12-verda-organic-food-store
-VERDA Organic Food Store by Moiz Ur Rehman
+# VERDA Organic Food Store
+
+Built by **Moiz Ur Rehman** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/moiz12/verda-organic-food-store/
